@@ -19,8 +19,8 @@ constexpr char todoReadToken[] = ""; // 网站为 decision-feed.php 设置的只
 
 // 时间与请求选项（通常保留默认值）
 constexpr char timeZone[] = "CST-8"; // POSIX TZ：中国大陆 / 台湾 UTC+8
-constexpr char ntpServer[] = "pool.ntp.org";
-constexpr char ntpBackup[] = "time.cloudflare.com";
+constexpr char ntpServer[] = "ntp.aliyun.com";
+constexpr char ntpBackup[] = "ntp1.aliyun.com";
 constexpr uint16_t apiTimeoutMs = 20000;
 constexpr uint16_t connectTimeoutMs = 7000;
 constexpr unsigned int maxTokens = 256; // 设为 0 可省略 max_tokens 字段
