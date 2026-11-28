@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="580" viewBox="0 0 920 580" role="img" aria-labelledby="diagram-title diagram-desc">
+  <title id="diagram-title">ESP32、OLED 与三个按键接线示意图</title>
+  <desc id="diagram-desc">OLED 的 VCC、GND、SDA、SCL 分别连接 ESP32 的 3V3、GND、GPIO21、GPIO22。饮食、运动、学习分别使用 GPIO32、GPIO26、GPIO27，按键的另一组接点共地。</desc>
+  <style>
+    text { font-family:"Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill:#172b36; }
+    .title { font-size:26px; font-weight:700; }
+    .label { font-size:20px; font-weight:700; }
+    .pin { font-size:16px; }
+    .note { font-size:15px; fill:#465963; }
+    .box { fill:#fff; stroke:#8ba7b0; stroke-width:1.5; }
+    .wire { fill:none; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; }
+    .ground { stroke:#354450; }
+  </style>
+  <rect width="920" height="580" rx="16" fill="#f3f8f8"/>
+  <text x="34" y="44" class="title">AI 桌面智能决策终端 · 接线示意</text>
+  <text x="34" y="72" class="note">按丝印连接，图中引脚位置经过重排。ESP32 通过 USB 供电。</text>
+  <rect x="35" y="105" width="215" height="402" rx="11" class="box"/>
+  <rect x="665" y="105" width="220" height="183" rx="11" class="box"/>
+  <text x="53" y="135" class="label">ESP32 DevKit V1</text>
+  <text x="684" y="135" class="label">SSD1306 OLED</text>
+  <g class="pin" text-anchor="end">
+    <text x="231" y="167">3V3</text>
+    <text x="231" y="201">GND</text>
+    <text x="231" y="235">GPIO21</text>
+    <text x="231" y="269">GPIO22</text>
+    <text x="231" y="337">GPIO32</text>
+    <text x="231" y="399">GPIO26</text>
+    <text x="231" y="461">GPIO27</text>
+  </g>
+  <g class="pin">
+    <text x="682" y="167">VCC</text>
+    <text x="682" y="201">GND</text>
+    <text x="682" y="235">SDA</text>
+    <text x="682" y="269">SCL</text>
+  </g>
+  <path d="M250 162H665" class="wire" stroke="#c5483f"/>
+  <path d="M250 196H665" class="wire ground"/>
+  <path d="M250 230H665" class="wire" stroke="#296c9f"/>
+  <path d="M250 264H665" class="wire" stroke="#18786b"/>
+  <g class="wire ground">
+    <path d="M375 196V207M365 207H385M369 212H381M373 217H377"/>
+    <path d="M545 503H881M545 503V511M535 511H555M539 516H551M543 521H547"/>
+    <path d="M630 332H840V503M630 394H840M630 456H840"/>
+  </g>
+  <path d="M250 332H531M250 394H531M250 456H531" class="wire" stroke="#7a4b9a"/>
+  <g fill="#354450">
+    <circle cx="375" cy="196" r="5"/>
+    <circle cx="840" cy="394" r="5"/>
+    <circle cx="840" cy="456" r="5"/>
+    <circle cx="840" cy="503" r="5"/>
+  </g>
+  <g class="pin">
+    <text x="654" y="326">饮食</text>
+    <text x="654" y="388">运动</text>
+    <text x="654" y="450">学习</text>
+  </g>
+  <g class="wire ground">
+    <path d="M531 332H557L597 316M603 332H630"/>
+    <path d="M531 394H557L597 378M603 394H630"/>
+    <path d="M531 456H557L597 440M603 456H630"/>
+  </g>
+  <g fill="#fff" stroke="#354450" stroke-width="2">
+    <circle cx="557" cy="332" r="4"/><circle cx="603" cy="332" r="4"/>
+    <circle cx="557" cy="394" r="4"/><circle cx="603" cy="394" r="4"/>
+    <circle cx="557" cy="456" r="4"/><circle cx="603" cy="456" r="4"/>
+  </g>
+  <text x="670" y="529" class="note">GND 共地 · 黑点表示接通</text>
+  <text x="35" y="549" class="note">按钮为常开触点。四脚按键的两组触点各选一脚，GPIO 使用内部上拉。</text>
+</svg>
